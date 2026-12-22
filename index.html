@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doable Tasks Sync</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f5f6f8; color: #1b1f24; padding: 24px;
+    }
+    main { max-width: 620px; background: #fff; border: 1px solid #e3e6ea; border-radius: 14px; padding: 36px 40px; }
+    h1 { margin: 0 0 4px; font-size: 1.7rem; }
+    .tag { margin: 0 0 20px; color: #5b6570; }
+    h2 { font-size: 1.05rem; margin: 26px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    a { color: #3056d3; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e6ea; font-size: .9rem; color: #5b6570; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111418; color: #e7eaee; }
+      main { background: #1a1f26; border-color: #2b333d; }
+      .tag, footer { color: #9aa6b2; }
+      a { color: #8fb0ff; }
+      footer { border-color: #2b333d; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Doable Tasks Sync</h1>
+  <p class="tag">A personal, self-hosted helper that copies Google Tasks into a private to-do list.</p>
+
+  <p>This app is a private automation tool run for its owner only. It connects to the
+  owner's Google Tasks account and copies open tasks from one list (by default
+  <em>My Tasks</em>) into a self-hosted task manager running on the owner's own
+  home server, then marks the original Google task completed.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads tasks (title, notes, due date, completion status) from the owner's Google Tasks list.</li>
+    <li>Creates a matching task in the owner's self-hosted to-do list.</li>
+    <li>Marks the Google task completed once the copy exists.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not delete tasks, read email, or access any other Google service.</li>
+    <li>It has no user accounts, no advertisements, and no third-party sharing.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Read the <a href="privacy.html">privacy policy</a> for what is accessed, stored and how to revoke access.</p>
+
+  <footer>
+    Contact: open an issue on the project's GitHub repository.
+  </footer>
+</main>
+</body>
+</html>

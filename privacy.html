@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Doable Tasks Sync</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f5f6f8; color: #1b1f24; padding: 24px;
+    }
+    main { max-width: 660px; background: #fff; border: 1px solid #e3e6ea; border-radius: 14px; padding: 36px 40px; }
+    h1 { margin: 0 0 2px; font-size: 1.6rem; }
+    .updated { margin: 0 0 22px; color: #5b6570; font-size: .92rem; }
+    h2 { font-size: 1.05rem; margin: 24px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    a { color: #3056d3; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e6ea; font-size: .9rem; color: #5b6570; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111418; color: #e7eaee; }
+      main { background: #1a1f26; border-color: #2b333d; }
+      .updated, footer { color: #9aa6b2; }
+      a { color: #8fb0ff; }
+      footer { border-color: #2b333d; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — Doable Tasks Sync</h1>
+  <p class="updated">Last updated: 22 December 2026</p>
+
+  <p>Doable Tasks Sync is a private, single-owner tool run on the owner's own home
+  server. It is not offered to the public and has no other users. This policy
+  explains what Google user data it accesses and how that data is handled.</p>
+
+  <h2>Google user data accessed</h2>
+  <p>When the owner connects the app, it requests only the Google Tasks scope
+  (<code>https://www.googleapis.com/auth/tasks</code>) and uses it to:</p>
+  <ul>
+    <li>read tasks (title, notes, due date and completion status) from the owner's Google Tasks list;</li>
+    <li>mark those tasks completed after they have been copied.</li>
+  </ul>
+  <p>No other Google data — email, calendar, contacts, files or account profile — is requested or read.</p>
+
+  <h2>How the data is used</h2>
+  <ul>
+    <li>Task text and due dates are copied into the owner's self-hosted task list so they appear there.</li>
+    <li>The data is used only for that purpose. It is not used for advertising, profiling or any other purpose.</li>
+  </ul>
+
+  <h2>Storage and retention</h2>
+  <ul>
+    <li>An OAuth refresh token is stored in a local configuration file on the owner's own server (file permissions restricted to the service account).</li>
+    <li>Copied tasks live in the owner's self-hosted task database until the owner deletes them.</li>
+    <li>An import log on the same server records task titles and timestamps.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <ul>
+    <li>No Google user data is sold, rented, or shared with any third party.</li>
+    <li>No Google user data is transferred to any other application.</li>
+    <li>No Google user data is used or transferred to determine creditworthiness or for lending purposes.</li>
+    <li>No human reads the data except the owner themselves, or where required by applicable law.</li>
+  </ul>
+
+  <h2>Revoking access and deleting data</h2>
+  <p>Access can be revoked at any time at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+  by removing access for Doable Tasks Sync. Deleting the local configuration file
+  and database records removes all copied data. The owner can also delete tasks
+  from the self-hosted task manager at any time.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: open an issue on the project's GitHub repository.</p>
+</main>
+</body>
+</html>
